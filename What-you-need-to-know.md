@@ -1,4 +1,5 @@
-# What you need to know
+# NB
+
 To get into bioinformatics, you need to;
 * Have a background knowledge in biology
 * Have knowledge in programming languages such as Python, R, Perl e.tc.
