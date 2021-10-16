@@ -6,6 +6,7 @@ To get into bioinformatics, you need to;
 * Good problem solving skills
 * Have knowledge in editing tools such as Jupiter Notebook
 * Have knowledge in data structures and various biological databases
-* Have data analysis skills using various data analysis tools e.g R, STATA, e.t.c
+* Have an idea about biological computational packages such as R, Matlab, among others
+ 
 
  
