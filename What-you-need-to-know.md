@@ -1,4 +1,4 @@
-# NB
+# To Note
 
 To get into bioinformatics, you need to;
 * Have a background knowledge in biology
